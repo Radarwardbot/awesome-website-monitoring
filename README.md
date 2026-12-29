@@ -1,10 +1,8 @@
 # Awesome Technical SEO & Website Monitoring [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-**English** · [Türkçe](README_TR.md)
-
 > Curated tools and resources for uptime, technical SEO, performance, security headers, SSL, AI search and AI crawler access.
 
-This list is maintained by [Radarward](https://radarward.com). Our own tools come first in the sections where they fit; all other entries are independent of us, and nobody pays to be listed.
+This list is maintained by [Radarward](https://github.com/Radarwardbot/radarward). Our own tools come first in the sections where they fit; all other entries are independent of us, and nobody pays to be listed.
 
 ## Contents
 
@@ -22,7 +20,7 @@ This list is maintained by [Radarward](https://radarward.com). Our own tools com
 
 ## Uptime monitoring
 
-- [Radarward](https://radarward.com) - AI agent (Radarwardbot) that monitors uptime, SSL, security headers, speed and technical SEO in one service; interface in Turkish.
+- [Radarward](https://radarward.com) - AI agent (Radarwardbot) that monitors uptime, SSL, security headers, speed and technical SEO in one service.
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Self-hosted open-source monitoring tool with status pages and many notification channels.
 - [Gatus](https://github.com/TwiN/gatus) - Open-source health dashboard configured in YAML, with checks for HTTP, TCP, DNS and more.
 - [Upptime](https://github.com/upptime/upptime) - Open-source uptime monitor and status page that runs on GitHub Actions, Issues and Pages.
@@ -125,7 +123,7 @@ This list is maintained by [Radarward](https://radarward.com). Our own tools com
 
 ## MCP servers for SEO / monitoring
 
-- [Radarward MCP](https://github.com/Radarwardbot/radarward-mcp) - Guide and client templates for the hosted Radarward server, with read and write tools (Pro plan and above).
+- [Radarward MCP](https://github.com/Radarwardbot/radarward-mcp) - Guide and client templates for the hosted Radarward server, with read and write tools.
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Lets assistants debug pages and record performance traces in Chrome.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Browser automation for assistants, by Microsoft.
 - [mcp-server-gsc](https://github.com/ahonn/mcp-server-gsc) - Community server for Google Search Console data.

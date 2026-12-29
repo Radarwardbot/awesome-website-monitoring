@@ -11,8 +11,7 @@ Thank you for helping to keep this list useful.
    - [Name](https://example.com/) - One neutral sentence that says what it does.
    ```
 
-3. Add the same entry with a Turkish description to `README_TR.md`. If you do not speak Turkish, say so in the pull request and we will translate it.
-4. Open one pull request per entry and explain briefly why it belongs here.
+3. Open one pull request per entry and explain briefly why it belongs here.
 
 ## Quality rules
 
