@@ -20,7 +20,7 @@ This list is maintained by [Radarward](https://github.com/Radarwardbot/radarward
 
 ## Uptime monitoring
 
-- [Radarward](https://radarward.com) - AI agent (Radarwardbot) that monitors uptime, SSL, security headers, speed and technical SEO in one service.
+- [Radarward](https://radarward.com) - 24/7 AI agent for SEO, uptime and security, with a free plan and public status pages.
 - [Uptime Kuma](https://github.com/louislam/uptime-kuma) - Self-hosted open-source monitoring tool with status pages and many notification channels.
 - [Gatus](https://github.com/TwiN/gatus) - Open-source health dashboard configured in YAML, with checks for HTTP, TCP, DNS and more.
 - [Upptime](https://github.com/upptime/upptime) - Open-source uptime monitor and status page that runs on GitHub Actions, Issues and Pages.
