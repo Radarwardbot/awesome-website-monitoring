@@ -66,7 +66,7 @@ This list is maintained by [Radarward](https://github.com/Radarwardbot/radarward
 ## Security headers & SSL
 
 - [Radarward](https://radarward.com) - Watches SSL expiry, HTTPS, security headers and cookie settings around the clock with passive checks.
-- [radarward-check](https://github.com/Radarwardbot/radarward-check) - Open-source CLI and GitHub Action by Radarward for a one-time check of SSL, headers, robots.txt and more.
+- [radarward-cli](https://github.com/Radarwardbot/radarward-cli) - Open-source command-line tool by Radarward for a one-time check of SSL, headers, on-page SEO, broken links and more.
 - [MDN HTTP Observatory](https://developer.mozilla.org/en-US/observatory) - Free scan that grades a site's security headers.
 - [Security Headers](https://securityheaders.com/) - Free scan that grades HTTP response headers.
 - [SSL Labs Server Test](https://www.ssllabs.com/ssltest/) - Free in-depth analysis of a public server's TLS configuration.
@@ -96,7 +96,7 @@ This list is maintained by [Radarward](https://github.com/Radarwardbot/radarward
 ## AI crawler access
 
 - [Radarward](https://radarward.com) - Monitors whether robots.txt lets AI crawlers in and reports changes.
-- [radarward-check](https://github.com/Radarwardbot/radarward-check) - One-time command-line check of robots.txt rules for 11 AI crawlers.
+- [radarward-cli](https://github.com/Radarwardbot/radarward-cli) - One-time command-line check of robots.txt rules for 11 AI crawlers.
 - [ai.robots.txt](https://github.com/ai-robots-txt/ai.robots.txt) - Community list of AI crawlers with ready-made blocking rules.
 - [Known Agents](https://knownagents.com/) - Directory of AI agents and crawlers, formerly Dark Visitors.
 - [OpenAI crawlers](https://developers.openai.com/api/docs/bots) - Official documentation for GPTBot, OAI-SearchBot and ChatGPT-User.
