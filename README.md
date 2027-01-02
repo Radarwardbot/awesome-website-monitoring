@@ -135,6 +135,7 @@ This list is maintained by [Radarward](https://github.com/Radarwardbot/radarward
 - [Sentry MCP](https://mcp.sentry.dev/) - Official server for Sentry errors and performance data.
 - [Grafana MCP](https://github.com/grafana/mcp-grafana) - Official server for Grafana dashboards, alerts and data sources.
 - [MCP Registry](https://registry.modelcontextprotocol.io/) - Official registry for finding more MCP servers.
+- [CorpusIQ](https://www.corpusiq.io/) - Hosted MCP server that connects Google Search Console, Google Analytics, Google Ads and other business data sources to AI assistants.
 
 ## Learning resources
 
